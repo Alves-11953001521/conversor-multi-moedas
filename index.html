@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor Multi Moedas</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>💱 Conversor Multi Moedas</h1>
+
+    <p id="cotacao">Atualizando cotações...</p>
+
+    <p id="resultado"></p>
+
+    <input type="number" id="valor" placeholder="Digite o valor">
+
+    <div class="row">
+      <select id="moedaOrigem"></select>
+      <button class="invert" onclick="inverter()">⇄</button>
+      <select id="moedaDestino"></select>
+    </div>
+
+    <!-- <input type="number" id="valor" placeholder="Digite o valor"> -->
+
+    <button onclick="converter()">Converter</button>
+
+    <!-- <p id="resultado"></p> -->
+
+    <button class="dark" onclick="toggleDark()">🌙 Modo escuro</button>
+
+    <p class="creditos">
+      Feito por <a href="https://github.com/Alves-11953001521" target="_blank">Alves</a>
+    </p>
+  </div>
+
+  <!-- JS -->
+  <script src="src/js/script.js"></script>
+</body>
+</html>
